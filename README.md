@@ -62,15 +62,36 @@ The primary aim with exploratory analysis is to examine the data for distributio
 <img width="1030" height="749" alt="15_eda_summary" src="https://github.com/user-attachments/assets/ccc49fa1-efcc-4024-9109-5caf731bcc8d" />
 
 
-# Summary of Work Performed
-- Loaded the Titanic dataset (891 passengers, 12 columns) and explored its structure.
-- Found no duplicate records; handled missing values in **Age** (177, filled with median), **Embarked** (2, filled with mode) and **Cabin** (687, filled with "Unknown"). The final dataset has no missing values.
-- Of 891 passengers, **342 survived** and **549 did not**.
-- **Gender:** about 74.2% of females survived compared with only 18.9% of males.
-- **Passenger class:** survival fell from 63.0% (1st class) to 47.3% (2nd class) and 24.2% (3rd class).
-- **Port of embarkation:** passengers from Cherbourg (C) had the highest survival rate (55.4%), compared with Queenstown (39.0%) and Southampton (33.9%).
-- **Correlation:** Fare has a positive correlation with Survived (0.26), and Pclass a negative one (-0.34). Pclass and Fare are strongly negatively correlated (-0.55).
-- The boxplots show outliers in both Age (older passengers) and Fare (a few very high fares).
+## summary :
+### 1. Data Understanding
+I understood the Titanic dataset and its different columns, such as Age, Gender, Passenger Class, Fare, and Survived. I learned how to check the number of rows, columns, and data types.
+
+### 2. Data Cleaning
+I learned how to identify missing values and duplicate records in the dataset. Missing values were handled using suitable methods like mean, median, and mode.
+
+### 3. Missing Value Analysis
+I understood how to find missing values in each column. The Cabin, Age, and Embarked columns contained missing values.
+
+### 4. Outlier Detection
+I learned how to identify outliers using boxplots. I also understood how the Interquartile Range (IQR) method helps to detect and remove outliers.
+
+### 5. Data Visualization
+I learned to represent data using different graphs like count plots, histograms, boxplots, and scatter plots. These graphs help us understand the data easily.
+
+### 6. Univariate Analysis
+I understood how to analyze a single variable using graphs. I used count plots and distribution plots to understand the data.
+
+### 7. Bivariate Analysis
+I learned how to compare two variables and understand their relationship. For example, I compared Age and Fare using scatter plots.
+
+### 8. Multivariate Analysis
+I understood how to analyze multiple variables together using cross-tabulation and heatmaps. It helped me identify relationships between different columns.
+
+### 9. Correlation Analysis
+I learned how to use a correlation heatmap to identify positive and negative relationships between numerical variables.
+
+### 10. Result
+From this experiment, I understood how to perform Exploratory Data Analysis using Python. I learned data cleaning, missing value handling, outlier detection, and data visualization. Finally, the dataset was successfully analyzed and saved into a new file.
 
 # Result
 Thus, Exploratory Data Analysis was successfully performed on the Titanic dataset.
